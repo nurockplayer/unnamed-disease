@@ -11,7 +11,7 @@
 盲測主持方式與回饋流程見[人類盲測指南](docs/PLAYTEST.md)。
 
 
-需求：Node 22.12+、24 或 26+（與 Vite 8／Vitest 5 一致）、pnpm。
+需求：Node 22.24.0+、24.24.0+ 或 26.15.1+（限各自的主版本；CI 使用 24.24.0）、pnpm。
 
 ```bash
 pnpm install
